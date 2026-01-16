@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/js-router/static/css/main.f8e503fb.css",
+    "main.js": "/js-router/static/js/main.384fa183.js",
+    "index.html": "/js-router/index.html",
+    "main.f8e503fb.css.map": "/js-router/static/css/main.f8e503fb.css.map",
+    "main.384fa183.js.map": "/js-router/static/js/main.384fa183.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.f8e503fb.css",
+    "static/js/main.384fa183.js"
+  ]
+}
